@@ -1,0 +1,349 @@
+
+/* Reset básico e configurações gerais */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f7f4;
+  color: #1f2937;
+  line-height: 1.6;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* Cabeçalho */
+header {
+  background: linear-gradient(135deg, #00695c, #00897b);
+  color: #ffffff;
+  padding: 2rem 1rem;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  position: relative;
+}
+
+.título {
+  font-size: 1.8rem;
+  margin-bottom: 1.2rem;
+  letter-spacing: 0.5px;
+}
+
+/* Menu de navegação */
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+nav a {
+  text-decoration: none;
+  color: #00695c;
+  background-color: #ffffff;
+  padding: 0.6rem 1.2rem;
+  border-radius: 25px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: transform 0.2s, background-color 0.2s, box-shadow 0.2s;
+  display: inline-block;
+}
+
+nav a:hover {
+  background-color: #e0f2f1;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Conteúdo principal */
+main {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+/* Artigos (Cartões) */
+article {
+  background-color: #ffffff;
+  padding: 2rem;
+  border-radius: 12px;
+  border-left: 6px solid #00897b;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+  transition: transform 0.3s, box-shadow 0.3s, background-color 0.3s;
+}
+
+article:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Destaque animado ao clicar no menu */
+article.destaque {
+  box-shadow: 0 0 0 4px rgba(0, 137, 123, 0.35);
+}
+
+article h2 {
+  color: #00695c;
+  margin-bottom: 1rem;
+  font-size: 1.4rem;
+}
+
+article p {
+  font-size: 1.05rem;
+  text-align: justify;
+  margin-bottom: 1rem;
+}
+
+/* Imagem */
+article img {
+  display: block;
+  width: 100%;
+  max-width: 550px;
+  height: auto;
+  margin: 1.5rem auto 0;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  cursor: zoom-in;
+  transition: transform 0.3s;
+}
+
+article img:hover {
+  transform: scale(1.02);
+}
+
+/* Rodapé */
+footer {
+  background-color: #004d40;
+  color: #e0f2f1;
+  text-align: center;
+  padding: 1.2rem;
+  margin-top: 3rem;
+  font-weight: 500;
+}
+
+/* --- Estilos extras para recursos do JavaScript --- */
+
+/* Botão de Modo Escuro */
+.btn-tema {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background-color: rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  padding: 0.4rem 0.8rem;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: bold;
+  transition: background 0.2s;
+}
+
+.btn-tema:hover {
+  background-color: rgba(255, 255, 255, 0.35);
+}
+
+/* Guia interativo de descarte */
+.guia-descarte {
+  margin-top: 1.5rem;
+  padding-top: 1.2rem;
+  border-top: 1px dashed #cbd5e1;
+}
+
+.guia-descarte h3 {
+  font-size: 1.1rem;
+  color: #00695c;
+  margin-bottom: 0.8rem;
+}
+
+.botoes-residuos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-bottom: 1rem;
+}
+
+.btn-residuo {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  color: #fff;
+  transition: opacity 0.2s, transform 0.1s;
+}
+
+.btn-residuo:hover {
+  opacity: 0.9;
+  transform: scale(1.03);
+}
+
+.btn-infectante { background-color: #d97706; }
+.btn-perfuro { background-color: #dc2626; }
+.btn-comum { background-color: #2563eb; }
+
+.info-residuo {
+  padding: 1rem;
+  border-radius: 8px;
+  background-color: #f8fafc;
+  border-left: 4px solid #00897b;
+  font-size: 0.95rem;
+}
+
+/* Botão Voltar ao Topo */
+.btn-topo {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #00897b;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+  display: none;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Tema Escuro */
+body.dark-mode {
+  background-color: #111827;
+  color: #f3f4f6;
+}
+
+body.dark-mode article {
+  background-color: #1f2937;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+body.dark-mode article h2,
+body.dark-mode .guia-descarte h3 {
+  color: #4db6ac;
+}
+
+body.dark-mode .info-residuo {
+  background-color: #374151;
+  color: #f9fafb;
+}
+
+/* Responsividade para celulares */
+@media (max-width: 600px) {
+  .título {
+    font-size: 1.4rem;
+    margin-top: 1.8rem;
+  }
+
+  article {
+    padding: 1.4rem;
+  }
+}
+document.addEventListener("DOMContentLoaded", () => {
+  // 1. ROLAGEM SUAVE E DESTAQUE AO CLICAR NO MENU
+  const linksMenu = document.querySelectorAll("nav a");
+
+  linksMenu.forEach((link) => {
+    link.addEventListener("click", (evento) => {
+      evento.preventDefault();
+      const idAlvo = link.getAttribute("href");
+      const secao = document.querySelector(idAlvo);
+
+      if (secao) {
+        secao.scrollIntoView({ behavior: "smooth", block: "center" });
+
+        // Adiciona borda de destaque temporária
+        secao.classList.add("destaque");
+        setTimeout(() => {
+          secao.classList.remove("destaque");
+        }, 1500);
+      }
+    });
+  });
+
+  // 2. BOTÃO DE MODO ESCURO NO CABEÇALHO
+  const header = document.querySelector("header");
+  const btnTema = document.createElement("button");
+  btnTema.className = "btn-tema";
+  btnTema.textContent = "🌙 Modo Escuro";
+  header.appendChild(btnTema);
+
+  btnTema.addEventListener("click", () => {
+    document.body.classList.toggle("dark-mode");
+    const modoEscuroAtivo = document.body.classList.contains("dark-mode");
+    btnTema.textContent = modoEscuroAtivo ? "☀️ Modo Claro" : "🌙 Modo Escuro";
+  });
+
+  // 3. GUIA INTERATIVO DE CORES E RECIPIENTES NO ARTIGO 2
+  const artigo2 = document.getElementById("projeto2");
+  if (artigo2) {
+    const guiaContainer = document.createElement("div");
+    guiaContainer.className = "guia-descarte";
+    guiaContainer.innerHTML = `
+      <h3>Clique para ver onde descartar cada tipo:</h3>
+      <div class="botoes-residuos">
+        <button class="btn-residuo btn-infectante" data-tipo="infectante">Infectantes (Luvas, Gazes)</button>
+        <button class="btn-residuo btn-perfuro" data-tipo="perfuro">Perfurocortantes (Seringas)</button>
+        <button class="btn-residuo btn-comum" data-tipo="comum">Resíduos Comuns</button>
+      </div>
+      <div class="info-residuo" id="info-residuo">
+        Selecione uma categoria acima para visualizar a regra de descarte.
+      </div>
+    `;
+    artigo2.appendChild(guiaContainer);
+
+    const textosDescarte = {
+      infectante:
+        "<strong>Saco Branco Leitoso (Símbolo de Risco Biológico):</strong> Destinado a materiais com sangue ou secreções, como gazes, luvas usadas, máscaras e curativos.",
+      perfuro:
+        "<strong>Caixa Rígida Amarela (Descarpack):</strong> Obrigatória para agulhas, seringas, lâminas e ampolas de vidro, evitando acidentes com profissionais da limpeza.",
+      comum:
+        "<strong>Lixo Comum (Saco Preto ou Azul/Reciclável):</strong> Papéis administrativos, embalagens limpas que não tiveram contato com pacientes e restos de alimentos.",
+    };
+
+    const caixaInfo = document.getElementById("info-residuo");
+    const botoes = guiaContainer.querySelectorAll(".btn-residuo");
+
+    botoes.forEach((botao) => {
+      botao.addEventListener("click", () => {
+        const tipo = botao.getAttribute("data-tipo");
+        caixaInfo.innerHTML = textosDescarte[tipo];
+      });
+    });
+  }
+
+  // 4. AMPLIAR IMAGEM AO CLICAR
+  const imagem = document.querySelector("#projeto1 img");
+  if (imagem) {
+    imagem.title = "Clique para ampliar ou reduzir";
+    let ampliada = false;
+
+    imagem.addEventListener("click", () => {
+      ampliada = !ampliada;
+      imagem.style.maxWidth = ampliada ? "100%" : "550px";
+      imagem.style.cursor = ampliada ? "zoom-out" : "zoom-in";
+    });
+  }
+
+  // 5. BOTÃO "VOLTAR AO TOPO"
+  const btnTopo = document.createElement("button");
+  btnTopo.className = "btn-topo";
+  btnTopo.innerHTML = "⬆";
+  btnTopo.title = "Voltar ao topo";
+  document.body.appendChild(btnTopo);
+
+  window.addEventListener("scroll", () => {
+    btnTopo.style.display = window.scrollY > 200 ? "flex" : "none";
+  });
+
+  btnTopo.addEventListener("click", () => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+});
